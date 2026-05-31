@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "name": "API测试快照",
+    "aeration_rate": 2.5,
+    "sparger_pore_size": 5,
+    "gas_hold_up": 12.5,
+    "mixing_time": 45.2,
+    "kla": 0.023,
+    "avg_bubble_diameter": 7.5,
+    "concentration_uniformity": 0.785,
+    "coalescence_factor": 1.35,
+    "created_at": "2026-05-26T10:57:33.031Z"
+  }
+]
